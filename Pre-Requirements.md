@@ -1,5 +1,3 @@
-## Pre-Requirements
-
 #### Windows
    
 ##### 1. Download and Install
