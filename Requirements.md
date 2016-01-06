@@ -25,7 +25,7 @@ Paste:
 `<FileList ToolsVersion="4.0" RuntimeVersion="4.0" Name="Mono 2.10.9 Profile" Redist="Mono_2.10.9">`   
 `</FileList>`   
    
-### 1. Import these two `*.reg` files.   
+### 1. Import the two `*.reg` files included in this repo.   
 ### 2. Open RPi.I2C.Net.sln with a double click.
 
 Part 1 is finished now.
