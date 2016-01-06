@@ -2,7 +2,7 @@
 
 ## Windows
    
-### 1. Download and Installs
+### 1. Download and Install
 
 - Visual Studio: <https://www.visualstudio.com/de-de/products/visual-studio-community-vs.aspx>
 - Mono: <http://www.mono-project.com/download/#download-win>
