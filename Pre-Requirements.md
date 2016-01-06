@@ -4,7 +4,7 @@
 
 _____
 
-### Windows
+## Windows
    
 ##### 1. Download and Install
 
@@ -35,6 +35,6 @@ Paste this and save:
 
 Part 1 is finished now.
 
-#### Raspbian / Linux
+## Raspbian / Linux
 
 Comming soon.
