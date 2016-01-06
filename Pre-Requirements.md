@@ -1,3 +1,9 @@
+## Your Choice:
+* `Develop on Windows` or  
+* `Develop directly on Raspberry Pi`  
+
+_____
+
 ### Windows
    
 ##### 1. Download and Install
