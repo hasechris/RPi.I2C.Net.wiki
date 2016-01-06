@@ -27,7 +27,7 @@ Run an elevated CMD. Don't forget to change the path to your actual Mono install
 Paste this and save:      
 ```xml   
 <?xml version="1.0" encoding="UTF-8"?>   
-<FileList ToolsVersion="4.0" RuntimeVersion="4.0" Name="Mono 2.10.9 Profile" Redist="Mono_2.10.9">   
+<FileList ToolsVersion="4.0" RuntimeVersion="4.0" Name="Mono Profile" Redist="Mono">   
 </FileList>   
 ```   
 ##### 3. Import the two `*.reg` files included in this repo.   
