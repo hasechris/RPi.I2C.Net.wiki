@@ -19,13 +19,13 @@ Run an elevated CMD then
 * `cd RedistList`   
 * `notepad FrameworkList.xml`   
    
-Paste:      
+Paste this and save:      
    
 `<?xml version="1.0" encoding="UTF-8"?>`   
 `<FileList ToolsVersion="4.0" RuntimeVersion="4.0" Name="Mono 2.10.9 Profile" Redist="Mono_2.10.9">`   
 `</FileList>`   
    
-### 1. Import the two `*.reg` files included in this repo.   
-### 2. Open RPi.I2C.Net.sln with a double click.
+### 3. Import the two `*.reg` files included in this repo.   
+### 4. Open RPi.I2C.Net.sln with a double click.
 
 Part 1 is finished now.
