@@ -1,4 +1,4 @@
-#### Windows
+### Windows
    
 ##### 1. Download and Install
 
@@ -28,3 +28,7 @@ Paste this and save:
 ##### 4. Open RPi.I2C.Net.sln with a double click.
 
 Part 1 is finished now.
+
+#### Raspbian / Linux
+
+Comming soon.
