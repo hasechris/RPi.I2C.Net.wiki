@@ -16,12 +16,12 @@ _____
     
 Run an elevated CMD. Don't forget to change the path to your actual Mono installation.  
 ```cmd   
-* cd "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0\Profile"   
-* mklink /d Mono "C:\Program Files (x86)\Mono\lib\mono\4.0"  <-- change this  
-* cd Mono   
-* mkdir RedistList   
-* cd RedistList   
-* notepad FrameworkList.xml
+cd "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0\Profile"   
+mklink /d Mono "C:\Program Files (x86)\Mono\lib\mono\4.0"  <-- change this  
+cd Mono   
+mkdir RedistList   
+cd RedistList   
+notepad FrameworkList.xml
 ```   
    
 Paste this and save:      
